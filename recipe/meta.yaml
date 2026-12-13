@@ -3,7 +3,7 @@
 
 package:
   name: r-easycsv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2f5e843dc068e2773330ea14b86f281e7836f7d6195433afbf459925ce2853c4
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
